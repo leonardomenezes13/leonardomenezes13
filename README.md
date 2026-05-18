@@ -51,16 +51,17 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
+
 ---
 
 ## 📊 GitHub Stats:
 
-![Leonardo's GitHub stats](https://github-readme-stats.vercel.app/api?username=leonardomom03&show_icons=true&theme=tokyonight)
+![Leonardo's GitHub stats](https://github-readme-stats.vercel.app/api?username=leonardomenezes13&show_icons=true&theme=tokyonight)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=leonardomom03&layout=compact&theme=tokyonight)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=leonardomenezes13&layout=compact&theme=tokyonight)
 
 ---
 
 ## 🔥 GitHub Streak:
 
-![GitHub Streak](https://streak-stats.demolab.com?user=leonardomom03&theme=tokyonight)
+![GitHub Streak](https://streak-stats.demolab.com?user=leonardomenezes13&theme=tokyonight)
